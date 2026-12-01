@@ -5,6 +5,7 @@ export const LINKS = {
   linkedin: "https://www.linkedin.com/in/krupa-modasiya-bb78b828b/",
   github: "https://github.com/Krupa909",
   aurex: "https://aurex-india-car-price-quality-estim.vercel.app/",
+  rupeeSense: "https://rupee-sense-1n6x.vercel.app/",
 };
 
 export const dashboards = [

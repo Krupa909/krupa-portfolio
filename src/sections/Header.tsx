@@ -12,7 +12,7 @@ export default function Header() {
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     localStorage.setItem("theme", theme);
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#101522" : "#F7F1E3");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#10243B" : "#F9FCFF");
   }, [theme]);
 
   useEffect(() => {
@@ -30,7 +30,6 @@ export default function Header() {
   return (
     <header className={`nav ${solid ? "solid" : ""}`}>
       <div className="wrap nav-in">
-        <a href="#home" className="logo" aria-label="Krupa Modasiya, home">K<span>.</span>M</a>
         <nav className={`links ${open ? "open" : ""}`} aria-label="Primary">
           {items.map(([id, label]) => (
             <a key={id} href={`#${id}`} className={active === id ? "on" : ""} onClick={() => setOpen(false)}>{label}</a>

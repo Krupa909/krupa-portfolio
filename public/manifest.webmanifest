@@ -4,7 +4,7 @@
   "description": "Portfolio of Krupa Modasiya, B.Sc. IT (FinTech) student at Marwadi University — Power BI dashboards, AUREX and data analytics projects.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#101522",
-  "theme_color": "#101522",
+  "background_color": "#10243B",
+  "theme_color": "#10243B",
   "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }

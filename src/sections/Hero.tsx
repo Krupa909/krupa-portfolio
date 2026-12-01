@@ -36,11 +36,11 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }} onMouseMove={move} onMouseLeave={reset} aria-hidden="true">
+        <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }} onMouseMove={move} onMouseLeave={reset}>
           <div ref={stage} className="orb-stage" style={{ transition: "transform .25s ease-out" }}>
             <div className="ring r3" /><div className="ring" /><div className="ring r2" />
             <div className="chart">{[40, 62, 48, 80, 66, 100].map((h, k) => <i key={k} style={{ height: `${h}%`, animationDelay: `${0.6 + k * 0.12}s` }} />)}</div>
-            <div className="sphere" /><div className="sphere2" /><div className="sphere3" />
+            <div className="portrait-frame"><img src="/krupa-photo.jpg" alt="Krupa Modasiya" /></div>
             <span className="chip" style={{ left: "-2%", top: "22%" }}>Power BI</span>
             <span className="chip" style={{ right: "0%", top: "58%", animationDelay: "-3s" }}>SQL</span>
             <span className="chip" style={{ left: "14%", bottom: "36%", animationDelay: "-5s" }}>FinTech</span>
